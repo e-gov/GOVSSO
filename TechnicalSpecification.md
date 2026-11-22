@@ -6,7 +6,7 @@ permalink: TechnicalSpecification
 
 # Technical specification
 {: .no_toc}
-v2.8, 2026-11-13
+v2.9, 2026-11-23
 
 - TOC
 {:toc}
@@ -687,7 +687,6 @@ The trust anchor for the TLS connection in the client application must be set to
 * [DigiCert Global Root G2](https://cacerts.digicert.com/DigiCertGlobalRootG2.crt.pem);
 * [GlobalSign R4](https://pki.goog/repo/certs/gsr4.pem);
 * [GTS Root R1](https://pki.goog/repo/certs/gtsr1.pem);
-* [GTS Root R2](https://pki.goog/repo/certs/gtsr2.pem);
 * [GTS Root R3](https://pki.goog/repo/certs/gtsr3.pem);
 * [GTS Root R4](https://pki.goog/repo/certs/gtsr4.pem);
 
@@ -832,6 +831,7 @@ If outgoing connections to GovSSO are restricted by IP addresses on the client a
 
 | Version, Date    | Description |
 |------------------|-------------|
+| 2.9, 2026-11-23  | Removed GTS Root R2 from TLS root certificates. According to https://bugzilla.mozilla.org/show_bug.cgi?id=2019619 this is not used for TLS. |
 | 2.8, 2026-11-13  | Add new TLS root certificates and SNI requirement, new GovSSO service IP addresses, new back-channel logout originating IP addresses. Document existing TLS protocol versions and cipher suites. |
 | 2.7, 2026-06-16  | Add `initiator` claim to ID Token when a non-default type has been configured for the client application. Describe `auth_time` claim in ID Token (has been present since 1.0). |
 | 2.6, 2025-03-11  | Add POST method support for logout request. |
