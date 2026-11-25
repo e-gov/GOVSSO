@@ -7,8 +7,10 @@ permalink: News
 # Uudised
 
 **13.11.2026**
+
+**Täiendus 25.11.2026:** `govsso-demo.ria.ee` keskkonnas tehti muudatus 23.11.2026. `govsso.ria.ee` keskkonnas toimub muudatus 08.12.2026. Peatükis 7.1.2 loetletud juursertifikaatide hulgast on eemaldatud GTS Root R2.
+
 ## Detsembris 2026 muutuvad `govsso-demo.ria.ee` ja `govsso.ria.ee` keskkonnas TLS juursertifikaadid ja IP-aadressid.
-Täpsed kuupäevad teatame eraldi.
 
 • Palume klientidel, kes on oma teenuses usaldanud DigiCert juursertifikaati (DigiCert Global Root G2), lisada enne muudatust usaldusankruks kõik peatükis 7.1.2 loetletud juursertifikaadid. DigiCert Global Root G2 jääb loendisse.<br/>
 • Palume klientidel, kes on oma teenuses usaldanud vahesertifikaati või otse TLS lõppolemi sertifikaati (`*.ria.ee`), asendada enne muudatust usaldusankur peatükis 7.1.2 loetletud juursertifikaatidega.<br/>
