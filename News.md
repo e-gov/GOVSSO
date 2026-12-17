@@ -8,7 +8,7 @@ permalink: News
 
 **13.11.2026**
 
-**Täiendus 25.11.2026:** `govsso-demo.ria.ee` keskkonnas tehti muudatus 23.11.2026. `govsso.ria.ee` keskkonnas toimub muudatus 08.12.2026. Peatükis 7.1.2 loetletud juursertifikaatide hulgast on eemaldatud GTS Root R2.
+**Täiendus:** `govsso-demo.ria.ee` keskkonnas tehti muudatus 23.11.2026. `govsso.ria.ee` keskkonnas toimub muudatus 17.12.2026. Peatükis 7.1.2 loetletud juursertifikaatide hulgast on eemaldatud GTS Root R2.
 
 ## Detsembris 2026 muutuvad `govsso-demo.ria.ee` ja `govsso.ria.ee` keskkonnas TLS juursertifikaadid ja IP-aadressid.
 
